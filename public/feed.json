@@ -1,5 +1,41 @@
 [
   {
+    "id": "steamboat springs|sars-cov-2|2026-11-23",
+    "title": "sars-cov-2 at Steamboat Springs \u2014 concentration up 217% vs. prior reading [2026-11-23]",
+    "site": "Steamboat Springs",
+    "pathogen": "sars-cov-2",
+    "date": "2026-11-23T07:00:00+00:00",
+    "value": 89600.0,
+    "reason": "concentration up 217% vs. prior reading"
+  },
+  {
+    "id": "aurora|sars-cov-2|2026-11-19",
+    "title": "sars-cov-2 at Aurora \u2014 concentration up 346% vs. prior reading [2026-11-19]",
+    "site": "Aurora",
+    "pathogen": "sars-cov-2",
+    "date": "2026-11-19T07:00:00+00:00",
+    "value": 24600.0,
+    "reason": "concentration up 346% vs. prior reading"
+  },
+  {
+    "id": "durango|sars-cov-2|2026-11-23",
+    "title": "sars-cov-2 at Durango \u2014 concentration up 433% vs. prior reading [2026-11-23]",
+    "site": "Durango",
+    "pathogen": "sars-cov-2",
+    "date": "2026-11-23T07:00:00+00:00",
+    "value": 33000.0,
+    "reason": "concentration up 433% vs. prior reading"
+  },
+  {
+    "id": "telluride|sars-cov-2|2026-11-23",
+    "title": "sars-cov-2 at Telluride \u2014 concentration up 544% vs. prior reading [2026-11-23]",
+    "site": "Telluride",
+    "pathogen": "sars-cov-2",
+    "date": "2026-11-23T07:00:00+00:00",
+    "value": 56700.0,
+    "reason": "concentration up 544% vs. prior reading"
+  },
+  {
     "id": "south platte|sars-cov-2|2026-11-18",
     "title": "sars-cov-2 at South Platte \u2014 concentration up 243% vs. prior reading [2026-11-18]",
     "site": "South Platte",
