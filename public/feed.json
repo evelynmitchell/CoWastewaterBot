@@ -1,5 +1,50 @@
 [
   {
+    "id": "upper blue sd - breckenridge|fluav|2026-11-30",
+    "title": "FLUAV at Upper Blue SD - Breckenridge \u2014 concentration up 225% vs. prior reading [2026-11-30]",
+    "site": "Upper Blue SD - Breckenridge",
+    "pathogen": "FLUAV",
+    "date": "2026-11-30T07:00:00+00:00",
+    "value": 38700.0,
+    "reason": "concentration up 225% vs. prior reading"
+  },
+  {
+    "id": "la junta|sars-cov-2|2026-11-30",
+    "title": "sars-cov-2 at La Junta \u2014 concentration up 235% vs. prior reading [2026-11-30]",
+    "site": "La Junta",
+    "pathogen": "sars-cov-2",
+    "date": "2026-11-30T07:00:00+00:00",
+    "value": 42100.0,
+    "reason": "concentration up 235% vs. prior reading"
+  },
+  {
+    "id": "silverthorne/dillon|sars-cov-2|2026-11-18",
+    "title": "sars-cov-2 at Silverthorne/Dillon \u2014 concentration up 300% vs. prior reading [2026-11-18]",
+    "site": "Silverthorne/Dillon",
+    "pathogen": "sars-cov-2",
+    "date": "2026-11-18T07:00:00+00:00",
+    "value": 52400.0,
+    "reason": "concentration up 300% vs. prior reading"
+  },
+  {
+    "id": "telluride|sars-cov-2|2026-11-30",
+    "title": "sars-cov-2 at Telluride \u2014 concentration up 510% vs. prior reading [2026-11-30]",
+    "site": "Telluride",
+    "pathogen": "sars-cov-2",
+    "date": "2026-11-30T07:00:00+00:00",
+    "value": 346000.0,
+    "reason": "concentration up 510% vs. prior reading"
+  },
+  {
+    "id": "aspen|ev-d68|2026-11-17",
+    "title": "EV-D68 at Aspen \u2014 concentration up 551% vs. prior reading [2026-11-17]",
+    "site": "Aspen",
+    "pathogen": "EV-D68",
+    "date": "2026-11-17T07:00:00+00:00",
+    "value": 81400.0,
+    "reason": "concentration up 551% vs. prior reading"
+  },
+  {
     "id": "steamboat springs|sars-cov-2|2026-11-23",
     "title": "sars-cov-2 at Steamboat Springs \u2014 concentration up 217% vs. prior reading [2026-11-23]",
     "site": "Steamboat Springs",
