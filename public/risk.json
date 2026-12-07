@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T15:07:23.361868+00:00",
+  "generated": "2026-12-07T15:09:19.768804+00:00",
   "sites": [
     {
       "site": "Alamosa",
@@ -953,9 +953,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 49800.0,
           "latest_date": "2024-07-30",
-          "n_history": 66,
+          "n_history": 65,
           "quintile": 5,
-          "percentile": 0.818,
+          "percentile": 0.815,
           "trend": "falling",
           "trend_pct": -50.1,
           "level": 1,
@@ -1433,7 +1433,7 @@
           "pathogen": "sars-cov-2",
           "latest_value": 507000.0,
           "latest_date": "2024-07-30",
-          "n_history": 64,
+          "n_history": 63,
           "quintile": 5,
           "percentile": 1.0,
           "trend": "flat",
