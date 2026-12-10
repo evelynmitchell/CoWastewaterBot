@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T15:10:54.061354+00:00",
+  "generated": "2026-12-10T15:10:28.968156+00:00",
   "sites": [
     {
       "site": "Alamosa",
@@ -10,10 +10,10 @@
         {
           "pathogen": "RSV",
           "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 198,
+          "latest_date": "2026-12-03",
+          "n_history": 199,
           "quintile": 5,
-          "percentile": 0.813,
+          "percentile": 0.814,
           "trend": "flat",
           "trend_pct": 0.0,
           "level": 1,
@@ -21,51 +21,18 @@
         },
         {
           "pathogen": "sars-cov-2",
-          "latest_value": 130000.0,
-          "latest_date": "2026-11-30",
+          "latest_value": 252000.0,
+          "latest_date": "2026-12-03",
           "n_history": 270,
           "quintile": 5,
-          "percentile": 0.852,
+          "percentile": 0.963,
           "trend": "rising",
-          "trend_pct": 55.1,
+          "trend_pct": 197.9,
           "level": 2,
           "verdict": "Avoid \u2014 elevated & rising"
         }
       ],
       "region": "San Luis Valley"
-    },
-    {
-      "site": "Aurora",
-      "level": 2,
-      "verdict": "Avoid \u2014 elevated & rising",
-      "driver": "sars-cov-2",
-      "pathogens": [
-        {
-          "pathogen": "RSV",
-          "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 210,
-          "quintile": 4,
-          "percentile": 0.795,
-          "trend": "flat",
-          "trend_pct": 0.0,
-          "level": 1,
-          "verdict": "Caution \u2014 elevated"
-        },
-        {
-          "pathogen": "sars-cov-2",
-          "latest_value": 34900.0,
-          "latest_date": "2026-11-30",
-          "n_history": 281,
-          "quintile": 4,
-          "percentile": 0.758,
-          "trend": "rising",
-          "trend_pct": 533.4,
-          "level": 2,
-          "verdict": "Avoid \u2014 elevated & rising"
-        }
-      ],
-      "region": "East"
     },
     {
       "site": "Boulder",
@@ -76,10 +43,10 @@
         {
           "pathogen": "RSV",
           "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 210,
+          "latest_date": "2026-12-03",
+          "n_history": 211,
           "quintile": 4,
-          "percentile": 0.733,
+          "percentile": 0.735,
           "trend": "flat",
           "trend_pct": 0.0,
           "level": 1,
@@ -87,13 +54,13 @@
         },
         {
           "pathogen": "sars-cov-2",
-          "latest_value": 54400.0,
-          "latest_date": "2026-11-30",
+          "latest_value": 54300.0,
+          "latest_date": "2026-12-03",
           "n_history": 290,
           "quintile": 4,
           "percentile": 0.71,
           "trend": "rising",
-          "trend_pct": 207.3,
+          "trend_pct": 250.3,
           "level": 2,
           "verdict": "Avoid \u2014 elevated & rising"
         }
@@ -122,39 +89,6 @@
       "region": "Northeast"
     },
     {
-      "site": "CO Springs - Combined",
-      "level": 2,
-      "verdict": "Avoid \u2014 elevated & rising",
-      "driver": "sars-cov-2",
-      "pathogens": [
-        {
-          "pathogen": "RSV",
-          "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 42,
-          "quintile": 5,
-          "percentile": 1.0,
-          "trend": "flat",
-          "trend_pct": 0.0,
-          "level": 1,
-          "verdict": "Caution \u2014 elevated"
-        },
-        {
-          "pathogen": "sars-cov-2",
-          "latest_value": 17100.0,
-          "latest_date": "2026-11-30",
-          "n_history": 42,
-          "quintile": 5,
-          "percentile": 0.833,
-          "trend": "rising",
-          "trend_pct": 2750.0,
-          "level": 2,
-          "verdict": "Avoid \u2014 elevated & rising"
-        }
-      ],
-      "region": null
-    },
-    {
       "site": "CO Springs - JD Phillips",
       "level": 2,
       "verdict": "Avoid \u2014 elevated & rising",
@@ -176,9 +110,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 25600.0,
           "latest_date": "2026-09-24",
-          "n_history": 270,
+          "n_history": 269,
           "quintile": 4,
-          "percentile": 0.611,
+          "percentile": 0.613,
           "trend": "rising",
           "trend_pct": 477.9,
           "level": 2,
@@ -230,9 +164,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 21900.0,
           "latest_date": "2026-11-30",
-          "n_history": 278,
+          "n_history": 277,
           "quintile": 4,
-          "percentile": 0.651,
+          "percentile": 0.653,
           "trend": "rising",
           "trend_pct": 106.6,
           "level": 2,
@@ -251,9 +185,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 104000.0,
           "latest_date": "2024-07-29",
-          "n_history": 64,
+          "n_history": 63,
           "quintile": 5,
-          "percentile": 0.828,
+          "percentile": 0.825,
           "trend": "rising",
           "trend_pct": 5100.0,
           "level": 2,
@@ -271,8 +205,8 @@
         {
           "pathogen": "RSV",
           "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 130,
+          "latest_date": "2026-12-03",
+          "n_history": 131,
           "quintile": 5,
           "percentile": 0.931,
           "trend": "flat",
@@ -282,18 +216,117 @@
         },
         {
           "pathogen": "sars-cov-2",
-          "latest_value": 30500.0,
-          "latest_date": "2026-11-30",
+          "latest_value": 37900.0,
+          "latest_date": "2026-12-03",
           "n_history": 187,
           "quintile": 4,
-          "percentile": 0.727,
+          "percentile": 0.77,
           "trend": "rising",
-          "trend_pct": 196.1,
+          "trend_pct": 29.4,
           "level": 2,
           "verdict": "Avoid \u2014 elevated & rising"
         }
       ],
       "region": "North"
+    },
+    {
+      "site": "Glenwood Springs",
+      "level": 2,
+      "verdict": "Avoid \u2014 elevated & rising",
+      "driver": "sars-cov-2",
+      "pathogens": [
+        {
+          "pathogen": "RSV",
+          "latest_value": 600.0,
+          "latest_date": "2026-12-03",
+          "n_history": 200,
+          "quintile": 4,
+          "percentile": 0.8,
+          "trend": "flat",
+          "trend_pct": 0.0,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        },
+        {
+          "pathogen": "sars-cov-2",
+          "latest_value": 96600.0,
+          "latest_date": "2026-12-03",
+          "n_history": 274,
+          "quintile": 5,
+          "percentile": 0.938,
+          "trend": "rising",
+          "trend_pct": 837.9,
+          "level": 2,
+          "verdict": "Avoid \u2014 elevated & rising"
+        }
+      ],
+      "region": "West"
+    },
+    {
+      "site": "Grand Junction - Persigo",
+      "level": 2,
+      "verdict": "Avoid \u2014 elevated & rising",
+      "driver": "sars-cov-2",
+      "pathogens": [
+        {
+          "pathogen": "RSV",
+          "latest_value": 600.0,
+          "latest_date": "2026-12-02",
+          "n_history": 191,
+          "quintile": 5,
+          "percentile": 0.817,
+          "trend": "flat",
+          "trend_pct": 0.0,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        },
+        {
+          "pathogen": "sars-cov-2",
+          "latest_value": 13700.0,
+          "latest_date": "2026-12-02",
+          "n_history": 267,
+          "quintile": 3,
+          "percentile": 0.558,
+          "trend": "rising",
+          "trend_pct": 55.7,
+          "level": 2,
+          "verdict": "Avoid \u2014 elevated & rising"
+        }
+      ],
+      "region": "West"
+    },
+    {
+      "site": "Greeley",
+      "level": 2,
+      "verdict": "Avoid \u2014 elevated & rising",
+      "driver": "sars-cov-2",
+      "pathogens": [
+        {
+          "pathogen": "RSV",
+          "latest_value": 600.0,
+          "latest_date": "2026-12-02",
+          "n_history": 214,
+          "quintile": 5,
+          "percentile": 0.874,
+          "trend": "flat",
+          "trend_pct": 0.0,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        },
+        {
+          "pathogen": "sars-cov-2",
+          "latest_value": 103000.0,
+          "latest_date": "2026-12-02",
+          "n_history": 288,
+          "quintile": 5,
+          "percentile": 0.969,
+          "trend": "rising",
+          "trend_pct": 909.8,
+          "level": 2,
+          "verdict": "Avoid \u2014 elevated & rising"
+        }
+      ],
+      "region": "Northeast"
     },
     {
       "site": "La Junta",
@@ -304,10 +337,10 @@
         {
           "pathogen": "RSV",
           "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 202,
+          "latest_date": "2026-12-03",
+          "n_history": 203,
           "quintile": 5,
-          "percentile": 0.896,
+          "percentile": 0.897,
           "trend": "flat",
           "trend_pct": 0.0,
           "level": 1,
@@ -317,9 +350,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 42100.0,
           "latest_date": "2026-11-30",
-          "n_history": 279,
+          "n_history": 278,
           "quintile": 5,
-          "percentile": 0.857,
+          "percentile": 0.86,
           "trend": "rising",
           "trend_pct": 60.7,
           "level": 2,
@@ -338,9 +371,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 151000.0,
           "latest_date": "2024-07-29",
-          "n_history": 52,
+          "n_history": 51,
           "quintile": 5,
-          "percentile": 0.904,
+          "percentile": 0.902,
           "trend": "rising",
           "trend_pct": 1026.9,
           "level": 2,
@@ -359,9 +392,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 190000.0,
           "latest_date": "2024-07-29",
-          "n_history": 60,
+          "n_history": 59,
           "quintile": 5,
-          "percentile": 0.933,
+          "percentile": 0.932,
           "trend": "rising",
           "trend_pct": 9400.0,
           "level": 2,
@@ -379,10 +412,10 @@
         {
           "pathogen": "RSV",
           "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 202,
+          "latest_date": "2026-12-03",
+          "n_history": 203,
           "quintile": 5,
-          "percentile": 0.876,
+          "percentile": 0.877,
           "trend": "flat",
           "trend_pct": 0.0,
           "level": 1,
@@ -390,46 +423,13 @@
         },
         {
           "pathogen": "sars-cov-2",
-          "latest_value": 51200.0,
-          "latest_date": "2026-11-30",
-          "n_history": 249,
+          "latest_value": 48000.0,
+          "latest_date": "2026-12-03",
+          "n_history": 250,
           "quintile": 5,
-          "percentile": 0.9,
+          "percentile": 0.888,
           "trend": "rising",
-          "trend_pct": 290.8,
-          "level": 2,
-          "verdict": "Avoid \u2014 elevated & rising"
-        }
-      ],
-      "region": "East"
-    },
-    {
-      "site": "Metro Wastewater RWHTF - PRC",
-      "level": 2,
-      "verdict": "Avoid \u2014 elevated & rising",
-      "driver": "sars-cov-2",
-      "pathogens": [
-        {
-          "pathogen": "RSV",
-          "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 210,
-          "quintile": 5,
-          "percentile": 0.838,
-          "trend": "flat",
-          "trend_pct": 0.0,
-          "level": 1,
-          "verdict": "Caution \u2014 elevated"
-        },
-        {
-          "pathogen": "sars-cov-2",
-          "latest_value": 17400.0,
-          "latest_date": "2026-11-30",
-          "n_history": 287,
-          "quintile": 4,
-          "percentile": 0.662,
-          "trend": "rising",
-          "trend_pct": 46.2,
+          "trend_pct": 72.7,
           "level": 2,
           "verdict": "Avoid \u2014 elevated & rising"
         }
@@ -445,8 +445,8 @@
         {
           "pathogen": "RSV",
           "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 30,
+          "latest_date": "2026-12-02",
+          "n_history": 31,
           "quintile": 5,
           "percentile": 1.0,
           "trend": "flat",
@@ -456,84 +456,18 @@
         },
         {
           "pathogen": "sars-cov-2",
-          "latest_value": 47800.0,
-          "latest_date": "2026-11-30",
+          "latest_value": 149000.0,
+          "latest_date": "2026-12-02",
           "n_history": 90,
           "quintile": 5,
-          "percentile": 0.889,
+          "percentile": 0.978,
           "trend": "rising",
-          "trend_pct": 79.7,
+          "trend_pct": 357.1,
           "level": 2,
           "verdict": "Avoid \u2014 elevated & rising"
         }
       ],
       "region": "West"
-    },
-    {
-      "site": "Pueblo",
-      "level": 2,
-      "verdict": "Avoid \u2014 elevated & rising",
-      "driver": "sars-cov-2",
-      "pathogens": [
-        {
-          "pathogen": "RSV",
-          "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 211,
-          "quintile": 5,
-          "percentile": 0.886,
-          "trend": "flat",
-          "trend_pct": 0.0,
-          "level": 1,
-          "verdict": "Caution \u2014 elevated"
-        },
-        {
-          "pathogen": "sars-cov-2",
-          "latest_value": 26400.0,
-          "latest_date": "2026-11-30",
-          "n_history": 286,
-          "quintile": 4,
-          "percentile": 0.769,
-          "trend": "rising",
-          "trend_pct": 133.6,
-          "level": 2,
-          "verdict": "Avoid \u2014 elevated & rising"
-        }
-      ],
-      "region": "South"
-    },
-    {
-      "site": "Silverthorne/Dillon",
-      "level": 2,
-      "verdict": "Avoid \u2014 elevated & rising",
-      "driver": "sars-cov-2",
-      "pathogens": [
-        {
-          "pathogen": "RSV",
-          "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 33,
-          "quintile": 5,
-          "percentile": 1.0,
-          "trend": "flat",
-          "trend_pct": 0.0,
-          "level": 1,
-          "verdict": "Caution \u2014 elevated"
-        },
-        {
-          "pathogen": "sars-cov-2",
-          "latest_value": 28000.0,
-          "latest_date": "2026-11-30",
-          "n_history": 95,
-          "quintile": 3,
-          "percentile": 0.537,
-          "trend": "rising",
-          "trend_pct": 113.7,
-          "level": 2,
-          "verdict": "Avoid \u2014 elevated & rising"
-        }
-      ],
-      "region": "Northwest"
     },
     {
       "site": "South Adams County",
@@ -545,9 +479,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 40400.0,
           "latest_date": "2024-07-29",
-          "n_history": 56,
+          "n_history": 55,
           "quintile": 5,
-          "percentile": 0.875,
+          "percentile": 0.891,
           "trend": "rising",
           "trend_pct": 1920.0,
           "level": 2,
@@ -565,10 +499,10 @@
         {
           "pathogen": "RSV",
           "latest_value": 600.0,
-          "latest_date": "2026-11-29",
-          "n_history": 214,
+          "latest_date": "2026-12-02",
+          "n_history": 215,
           "quintile": 4,
-          "percentile": 0.799,
+          "percentile": 0.8,
           "trend": "flat",
           "trend_pct": 0.0,
           "level": 1,
@@ -576,51 +510,18 @@
         },
         {
           "pathogen": "sars-cov-2",
-          "latest_value": 28800.0,
-          "latest_date": "2026-11-29",
-          "n_history": 292,
+          "latest_value": 36900.0,
+          "latest_date": "2026-12-02",
+          "n_history": 293,
           "quintile": 4,
-          "percentile": 0.682,
+          "percentile": 0.734,
           "trend": "rising",
-          "trend_pct": 249.1,
+          "trend_pct": 30.4,
           "level": 2,
           "verdict": "Avoid \u2014 elevated & rising"
         }
       ],
       "region": "East"
-    },
-    {
-      "site": "Steamboat Springs",
-      "level": 2,
-      "verdict": "Avoid \u2014 elevated & rising",
-      "driver": "sars-cov-2",
-      "pathogens": [
-        {
-          "pathogen": "RSV",
-          "latest_value": 600.0,
-          "latest_date": "2026-11-23",
-          "n_history": 197,
-          "quintile": 4,
-          "percentile": 0.792,
-          "trend": "flat",
-          "trend_pct": 0.0,
-          "level": 1,
-          "verdict": "Caution \u2014 elevated"
-        },
-        {
-          "pathogen": "sars-cov-2",
-          "latest_value": 89600.0,
-          "latest_date": "2026-11-23",
-          "n_history": 275,
-          "quintile": 4,
-          "percentile": 0.8,
-          "trend": "rising",
-          "trend_pct": 282.9,
-          "level": 2,
-          "verdict": "Avoid \u2014 elevated & rising"
-        }
-      ],
-      "region": "Northwest"
     },
     {
       "site": "Telluride",
@@ -631,10 +532,10 @@
         {
           "pathogen": "RSV",
           "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 199,
+          "latest_date": "2026-12-02",
+          "n_history": 200,
           "quintile": 5,
-          "percentile": 0.804,
+          "percentile": 0.805,
           "trend": "flat",
           "trend_pct": 0.0,
           "level": 1,
@@ -642,13 +543,13 @@
         },
         {
           "pathogen": "sars-cov-2",
-          "latest_value": 346000.0,
-          "latest_date": "2026-11-30",
+          "latest_value": 14200.0,
+          "latest_date": "2026-12-02",
           "n_history": 279,
-          "quintile": 5,
-          "percentile": 0.964,
+          "quintile": 3,
+          "percentile": 0.502,
           "trend": "rising",
-          "trend_pct": 57566.7,
+          "trend_pct": 61.4,
           "level": 2,
           "verdict": "Avoid \u2014 elevated & rising"
         }
@@ -698,39 +599,6 @@
       "region": "Central"
     },
     {
-      "site": "Upper Blue SD - Breckenridge",
-      "level": 2,
-      "verdict": "Avoid \u2014 elevated & rising",
-      "driver": "sars-cov-2",
-      "pathogens": [
-        {
-          "pathogen": "RSV",
-          "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 208,
-          "quintile": 4,
-          "percentile": 0.764,
-          "trend": "flat",
-          "trend_pct": 0.0,
-          "level": 1,
-          "verdict": "Caution \u2014 elevated"
-        },
-        {
-          "pathogen": "sars-cov-2",
-          "latest_value": 163000.0,
-          "latest_date": "2026-11-30",
-          "n_history": 285,
-          "quintile": 5,
-          "percentile": 0.877,
-          "trend": "rising",
-          "trend_pct": 220.9,
-          "level": 2,
-          "verdict": "Avoid \u2014 elevated & rising"
-        }
-      ],
-      "region": "Northwest"
-    },
-    {
       "site": "Walden",
       "level": 2,
       "verdict": "Avoid \u2014 elevated & rising",
@@ -761,9 +629,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 61400.0,
           "latest_date": "2024-07-29",
-          "n_history": 55,
+          "n_history": 54,
           "quintile": 4,
-          "percentile": 0.745,
+          "percentile": 0.741,
           "trend": "falling",
           "trend_pct": -43.1,
           "level": 1,
@@ -781,10 +649,10 @@
         {
           "pathogen": "RSV",
           "latest_value": 600.0,
-          "latest_date": "2026-12-01",
-          "n_history": 207,
+          "latest_date": "2026-12-03",
+          "n_history": 208,
           "quintile": 5,
-          "percentile": 0.816,
+          "percentile": 0.817,
           "trend": "flat",
           "trend_pct": 0.0,
           "level": 1,
@@ -792,18 +660,51 @@
         },
         {
           "pathogen": "sars-cov-2",
-          "latest_value": 24300.0,
-          "latest_date": "2026-12-01",
+          "latest_value": 35100.0,
+          "latest_date": "2026-12-03",
           "n_history": 286,
-          "quintile": 3,
-          "percentile": 0.549,
+          "quintile": 4,
+          "percentile": 0.633,
           "trend": "falling",
-          "trend_pct": -82.6,
+          "trend_pct": -75.6,
           "level": 1,
           "verdict": "Caution \u2014 elevated"
         }
       ],
       "region": "West"
+    },
+    {
+      "site": "Aurora",
+      "level": 1,
+      "verdict": "Caution \u2014 elevated",
+      "driver": "RSV",
+      "pathogens": [
+        {
+          "pathogen": "RSV",
+          "latest_value": 600.0,
+          "latest_date": "2026-12-03",
+          "n_history": 211,
+          "quintile": 4,
+          "percentile": 0.796,
+          "trend": "flat",
+          "trend_pct": 0.0,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        },
+        {
+          "pathogen": "sars-cov-2",
+          "latest_value": 25900.0,
+          "latest_date": "2026-12-03",
+          "n_history": 281,
+          "quintile": 4,
+          "percentile": 0.701,
+          "trend": "flat",
+          "trend_pct": 5.3,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        }
+      ],
+      "region": "East"
     },
     {
       "site": "Berthoud",
@@ -815,9 +716,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 2000.0,
           "latest_date": "2024-07-29",
-          "n_history": 62,
+          "n_history": 61,
           "quintile": 3,
-          "percentile": 0.468,
+          "percentile": 0.475,
           "trend": "falling",
           "trend_pct": -98.8,
           "level": 1,
@@ -836,9 +737,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 65200.0,
           "latest_date": "2024-07-29",
-          "n_history": 63,
+          "n_history": 62,
           "quintile": 4,
-          "percentile": 0.73,
+          "percentile": 0.726,
           "trend": "falling",
           "trend_pct": -24.8,
           "level": 1,
@@ -846,6 +747,39 @@
         }
       ],
       "region": "North"
+    },
+    {
+      "site": "CO Springs - Combined",
+      "level": 1,
+      "verdict": "Caution \u2014 elevated",
+      "driver": "RSV",
+      "pathogens": [
+        {
+          "pathogen": "RSV",
+          "latest_value": 600.0,
+          "latest_date": "2026-12-03",
+          "n_history": 43,
+          "quintile": 5,
+          "percentile": 1.0,
+          "trend": "flat",
+          "trend_pct": 0.0,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        },
+        {
+          "pathogen": "sars-cov-2",
+          "latest_value": 19000.0,
+          "latest_date": "2026-12-03",
+          "n_history": 43,
+          "quintile": 5,
+          "percentile": 0.884,
+          "trend": "falling",
+          "trend_pct": -21.8,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        }
+      ],
+      "region": null
     },
     {
       "site": "CO Springs - Las Vegas",
@@ -869,9 +803,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 4790.0,
           "latest_date": "2026-09-24",
-          "n_history": 267,
+          "n_history": 266,
           "quintile": 3,
-          "percentile": 0.416,
+          "percentile": 0.417,
           "trend": "falling",
           "trend_pct": -23.0,
           "level": 1,
@@ -890,9 +824,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 115000.0,
           "latest_date": "2024-07-29",
-          "n_history": 65,
+          "n_history": 64,
           "quintile": 4,
-          "percentile": 0.785,
+          "percentile": 0.781,
           "trend": "falling",
           "trend_pct": -55.1,
           "level": 1,
@@ -911,9 +845,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 221000.0,
           "latest_date": "2024-07-29",
-          "n_history": 58,
+          "n_history": 57,
           "quintile": 5,
-          "percentile": 0.862,
+          "percentile": 0.877,
           "trend": "falling",
           "trend_pct": -23.3,
           "level": 1,
@@ -974,9 +908,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 73000.0,
           "latest_date": "2024-07-22",
-          "n_history": 60,
+          "n_history": 59,
           "quintile": 3,
-          "percentile": 0.45,
+          "percentile": 0.458,
           "trend": "falling",
           "trend_pct": -38.7,
           "level": 1,
@@ -1016,9 +950,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 67100.0,
           "latest_date": "2024-07-29",
-          "n_history": 61,
+          "n_history": 60,
           "quintile": 4,
-          "percentile": 0.754,
+          "percentile": 0.75,
           "trend": "falling",
           "trend_pct": -51.4,
           "level": 1,
@@ -1037,9 +971,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 132000.0,
           "latest_date": "2024-07-29",
-          "n_history": 64,
+          "n_history": 63,
           "quintile": 4,
-          "percentile": 0.797,
+          "percentile": 0.794,
           "trend": "falling",
           "trend_pct": -34.0,
           "level": 1,
@@ -1047,105 +981,6 @@
         }
       ],
       "region": "Northwest"
-    },
-    {
-      "site": "Glenwood Springs",
-      "level": 1,
-      "verdict": "Caution \u2014 elevated",
-      "driver": "RSV",
-      "pathogens": [
-        {
-          "pathogen": "RSV",
-          "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 199,
-          "quintile": 4,
-          "percentile": 0.799,
-          "trend": "flat",
-          "trend_pct": 0.0,
-          "level": 1,
-          "verdict": "Caution \u2014 elevated"
-        },
-        {
-          "pathogen": "sars-cov-2",
-          "latest_value": 7720.0,
-          "latest_date": "2026-11-30",
-          "n_history": 274,
-          "quintile": 3,
-          "percentile": 0.515,
-          "trend": "falling",
-          "trend_pct": -77.6,
-          "level": 1,
-          "verdict": "Caution \u2014 elevated"
-        }
-      ],
-      "region": "West"
-    },
-    {
-      "site": "Grand Junction - Persigo",
-      "level": 1,
-      "verdict": "Caution \u2014 elevated",
-      "driver": "RSV",
-      "pathogens": [
-        {
-          "pathogen": "RSV",
-          "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 190,
-          "quintile": 5,
-          "percentile": 0.816,
-          "trend": "flat",
-          "trend_pct": 0.0,
-          "level": 1,
-          "verdict": "Caution \u2014 elevated"
-        },
-        {
-          "pathogen": "sars-cov-2",
-          "latest_value": 12000.0,
-          "latest_date": "2026-11-30",
-          "n_history": 267,
-          "quintile": 3,
-          "percentile": 0.539,
-          "trend": "falling",
-          "trend_pct": -70.4,
-          "level": 1,
-          "verdict": "Caution \u2014 elevated"
-        }
-      ],
-      "region": "West"
-    },
-    {
-      "site": "Greeley",
-      "level": 1,
-      "verdict": "Caution \u2014 elevated",
-      "driver": "RSV",
-      "pathogens": [
-        {
-          "pathogen": "RSV",
-          "latest_value": 600.0,
-          "latest_date": "2026-11-29",
-          "n_history": 213,
-          "quintile": 5,
-          "percentile": 0.873,
-          "trend": "flat",
-          "trend_pct": 0.0,
-          "level": 1,
-          "verdict": "Caution \u2014 elevated"
-        },
-        {
-          "pathogen": "sars-cov-2",
-          "latest_value": 13200.0,
-          "latest_date": "2026-11-29",
-          "n_history": 287,
-          "quintile": 4,
-          "percentile": 0.718,
-          "trend": "flat",
-          "trend_pct": -9.6,
-          "level": 1,
-          "verdict": "Caution \u2014 elevated"
-        }
-      ],
-      "region": "Northeast"
     },
     {
       "site": "Highlands Ranch Water and Sanitation District",
@@ -1190,9 +1025,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 103000.0,
           "latest_date": "2024-07-29",
-          "n_history": 66,
+          "n_history": 65,
           "quintile": 5,
-          "percentile": 0.803,
+          "percentile": 0.815,
           "trend": "flat",
           "trend_pct": -3.7,
           "level": 1,
@@ -1231,10 +1066,10 @@
         {
           "pathogen": "RSV",
           "latest_value": 600.0,
-          "latest_date": "2026-11-30",
-          "n_history": 210,
+          "latest_date": "2026-12-03",
+          "n_history": 211,
           "quintile": 5,
-          "percentile": 0.824,
+          "percentile": 0.825,
           "trend": "flat",
           "trend_pct": 0.0,
           "level": 1,
@@ -1242,13 +1077,46 @@
         },
         {
           "pathogen": "sars-cov-2",
-          "latest_value": 14200.0,
-          "latest_date": "2026-11-30",
+          "latest_value": 27800.0,
+          "latest_date": "2026-12-03",
           "n_history": 288,
-          "quintile": 3,
-          "percentile": 0.538,
-          "trend": "falling",
-          "trend_pct": -73.5,
+          "quintile": 4,
+          "percentile": 0.698,
+          "trend": "flat",
+          "trend_pct": -7.0,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        }
+      ],
+      "region": "East"
+    },
+    {
+      "site": "Metro Wastewater RWHTF - PRC",
+      "level": 1,
+      "verdict": "Caution \u2014 elevated",
+      "driver": "RSV",
+      "pathogens": [
+        {
+          "pathogen": "RSV",
+          "latest_value": 600.0,
+          "latest_date": "2026-12-03",
+          "n_history": 211,
+          "quintile": 5,
+          "percentile": 0.839,
+          "trend": "flat",
+          "trend_pct": 0.0,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        },
+        {
+          "pathogen": "sars-cov-2",
+          "latest_value": 33500.0,
+          "latest_date": "2026-12-03",
+          "n_history": 287,
+          "quintile": 4,
+          "percentile": 0.784,
+          "trend": "flat",
+          "trend_pct": -4.0,
           "level": 1,
           "verdict": "Caution \u2014 elevated"
         }
@@ -1265,9 +1133,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 23000.0,
           "latest_date": "2024-07-25",
-          "n_history": 48,
+          "n_history": 47,
           "quintile": 4,
-          "percentile": 0.604,
+          "percentile": 0.617,
           "trend": "falling",
           "trend_pct": -99.2,
           "level": 1,
@@ -1286,9 +1154,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 38300.0,
           "latest_date": "2024-07-29",
-          "n_history": 60,
+          "n_history": 59,
           "quintile": 3,
-          "percentile": 0.583,
+          "percentile": 0.593,
           "trend": "falling",
           "trend_pct": -84.7,
           "level": 1,
@@ -1296,6 +1164,39 @@
         }
       ],
       "region": "Southwest"
+    },
+    {
+      "site": "Pueblo",
+      "level": 1,
+      "verdict": "Caution \u2014 elevated",
+      "driver": "RSV",
+      "pathogens": [
+        {
+          "pathogen": "RSV",
+          "latest_value": 600.0,
+          "latest_date": "2026-12-03",
+          "n_history": 212,
+          "quintile": 5,
+          "percentile": 0.887,
+          "trend": "flat",
+          "trend_pct": 0.0,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        },
+        {
+          "pathogen": "sars-cov-2",
+          "latest_value": 46100.0,
+          "latest_date": "2026-12-03",
+          "n_history": 287,
+          "quintile": 5,
+          "percentile": 0.843,
+          "trend": "falling",
+          "trend_pct": -39.3,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        }
+      ],
+      "region": "South"
     },
     {
       "site": "Ridgway",
@@ -1340,6 +1241,39 @@
       "region": "Central"
     },
     {
+      "site": "Silverthorne/Dillon",
+      "level": 1,
+      "verdict": "Caution \u2014 elevated",
+      "driver": "RSV",
+      "pathogens": [
+        {
+          "pathogen": "RSV",
+          "latest_value": 600.0,
+          "latest_date": "2026-12-02",
+          "n_history": 34,
+          "quintile": 5,
+          "percentile": 1.0,
+          "trend": "flat",
+          "trend_pct": 0.0,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        },
+        {
+          "pathogen": "sars-cov-2",
+          "latest_value": 21200.0,
+          "latest_date": "2026-12-02",
+          "n_history": 95,
+          "quintile": 3,
+          "percentile": 0.495,
+          "trend": "falling",
+          "trend_pct": -59.5,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        }
+      ],
+      "region": "Northwest"
+    },
+    {
       "site": "Snowmass Village",
       "level": 1,
       "verdict": "Caution \u2014 elevated",
@@ -1349,9 +1283,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 153000.0,
           "latest_date": "2024-07-29",
-          "n_history": 65,
+          "n_history": 64,
           "quintile": 4,
-          "percentile": 0.708,
+          "percentile": 0.719,
           "trend": "falling",
           "trend_pct": -41.2,
           "level": 1,
@@ -1370,9 +1304,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 104000.0,
           "latest_date": "2024-07-29",
-          "n_history": 63,
+          "n_history": 62,
           "quintile": 5,
-          "percentile": 0.81,
+          "percentile": 0.806,
           "trend": "flat",
           "trend_pct": -6.3,
           "level": 1,
@@ -1380,6 +1314,39 @@
         }
       ],
       "region": "North"
+    },
+    {
+      "site": "Steamboat Springs",
+      "level": 1,
+      "verdict": "Caution \u2014 elevated",
+      "driver": "RSV",
+      "pathogens": [
+        {
+          "pathogen": "RSV",
+          "latest_value": 600.0,
+          "latest_date": "2026-12-02",
+          "n_history": 199,
+          "quintile": 4,
+          "percentile": 0.794,
+          "trend": "flat",
+          "trend_pct": 0.0,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        },
+        {
+          "pathogen": "sars-cov-2",
+          "latest_value": 30400.0,
+          "latest_date": "2026-12-02",
+          "n_history": 276,
+          "quintile": 4,
+          "percentile": 0.67,
+          "trend": "flat",
+          "trend_pct": 7.4,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        }
+      ],
+      "region": "Northwest"
     },
     {
       "site": "Tri-Lakes - Woodmoor North",
@@ -1424,6 +1391,39 @@
       "region": "Central"
     },
     {
+      "site": "Upper Blue SD - Breckenridge",
+      "level": 1,
+      "verdict": "Caution \u2014 elevated",
+      "driver": "RSV",
+      "pathogens": [
+        {
+          "pathogen": "RSV",
+          "latest_value": 600.0,
+          "latest_date": "2026-12-03",
+          "n_history": 209,
+          "quintile": 4,
+          "percentile": 0.766,
+          "trend": "falling",
+          "trend_pct": -89.3,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        },
+        {
+          "pathogen": "sars-cov-2",
+          "latest_value": 39900.0,
+          "latest_date": "2026-12-03",
+          "n_history": 285,
+          "quintile": 3,
+          "percentile": 0.6,
+          "trend": "falling",
+          "trend_pct": -67.8,
+          "level": 1,
+          "verdict": "Caution \u2014 elevated"
+        }
+      ],
+      "region": "Northwest"
+    },
+    {
       "site": "Windsor",
       "level": 1,
       "verdict": "Caution \u2014 elevated",
@@ -1454,9 +1454,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 86500.0,
           "latest_date": "2024-07-29",
-          "n_history": 63,
+          "n_history": 62,
           "quintile": 4,
-          "percentile": 0.746,
+          "percentile": 0.742,
           "trend": "flat",
           "trend_pct": -6.0,
           "level": 1,
@@ -1523,9 +1523,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 21100.0,
           "latest_date": "2024-07-11",
-          "n_history": 54,
+          "n_history": 53,
           "quintile": 2,
-          "percentile": 0.389,
+          "percentile": 0.396,
           "trend": "falling",
           "trend_pct": -81.3,
           "level": 0,
@@ -1592,9 +1592,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 2000.0,
           "latest_date": "2024-07-29",
-          "n_history": 62,
+          "n_history": 61,
           "quintile": 2,
-          "percentile": 0.355,
+          "percentile": 0.361,
           "trend": "falling",
           "trend_pct": -96.2,
           "level": 0,

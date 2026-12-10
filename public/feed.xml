@@ -2,13 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:cowastewaterbot:notable-changes</id>
   <title>Colorado Wastewater Surveillance — notable changes</title>
-  <updated>2026-11-30T07:00:00+00:00</updated>
+  <updated>2026-12-03T07:00:00+00:00</updated>
   <author>
     <name>CoWastewaterBot</name>
   </author>
   <link href="https://cdphe.colorado.gov/dcphr/wastewater" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Notable changes in Colorado (CDPHE) wastewater surveillance data.</subtitle>
+  <entry>
+    <id>upper blue sd - breckenridge|fluav|2026-12-03</id>
+    <title>FLUAV at Upper Blue SD - Breckenridge — concentration up 254% vs. prior reading [2026-12-03]</title>
+    <updated>2026-12-03T07:00:00+00:00</updated>
+    <content>FLUAV at Upper Blue SD - Breckenridge — concentration up 254% vs. prior reading [2026-12-03]
+Concentration: 137000.0
+Why flagged: concentration up 254% vs. prior reading</content>
+    <published>2026-12-03T07:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>greeley|sars-cov-2|2026-12-02</id>
+    <title>sars-cov-2 at Greeley — concentration up 680% vs. prior reading [2026-12-02]</title>
+    <updated>2026-12-02T07:00:00+00:00</updated>
+    <content>sars-cov-2 at Greeley — concentration up 680% vs. prior reading [2026-12-02]
+Concentration: 103000.0
+Why flagged: concentration up 680% vs. prior reading</content>
+    <published>2026-12-02T07:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>glenwood springs|sars-cov-2|2026-12-03</id>
+    <title>sars-cov-2 at Glenwood Springs — concentration up 1151% vs. prior reading [2026-12-03]</title>
+    <updated>2026-12-03T07:00:00+00:00</updated>
+    <content>sars-cov-2 at Glenwood Springs — concentration up 1151% vs. prior reading [2026-12-03]
+Concentration: 96600.0
+Why flagged: concentration up 1151% vs. prior reading</content>
+    <published>2026-12-03T07:00:00+00:00</published>
+  </entry>
   <entry>
     <id>upper blue sd - breckenridge|fluav|2026-11-30</id>
     <title>FLUAV at Upper Blue SD - Breckenridge — concentration up 225% vs. prior reading [2026-11-30]</title>

@@ -1,5 +1,32 @@
 [
   {
+    "id": "upper blue sd - breckenridge|fluav|2026-12-03",
+    "title": "FLUAV at Upper Blue SD - Breckenridge \u2014 concentration up 254% vs. prior reading [2026-12-03]",
+    "site": "Upper Blue SD - Breckenridge",
+    "pathogen": "FLUAV",
+    "date": "2026-12-03T07:00:00+00:00",
+    "value": 137000.0,
+    "reason": "concentration up 254% vs. prior reading"
+  },
+  {
+    "id": "greeley|sars-cov-2|2026-12-02",
+    "title": "sars-cov-2 at Greeley \u2014 concentration up 680% vs. prior reading [2026-12-02]",
+    "site": "Greeley",
+    "pathogen": "sars-cov-2",
+    "date": "2026-12-02T07:00:00+00:00",
+    "value": 103000.0,
+    "reason": "concentration up 680% vs. prior reading"
+  },
+  {
+    "id": "glenwood springs|sars-cov-2|2026-12-03",
+    "title": "sars-cov-2 at Glenwood Springs \u2014 concentration up 1151% vs. prior reading [2026-12-03]",
+    "site": "Glenwood Springs",
+    "pathogen": "sars-cov-2",
+    "date": "2026-12-03T07:00:00+00:00",
+    "value": 96600.0,
+    "reason": "concentration up 1151% vs. prior reading"
+  },
+  {
     "id": "upper blue sd - breckenridge|fluav|2026-11-30",
     "title": "FLUAV at Upper Blue SD - Breckenridge \u2014 concentration up 225% vs. prior reading [2026-11-30]",
     "site": "Upper Blue SD - Breckenridge",
