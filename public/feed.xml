@@ -2,13 +2,67 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:cowastewaterbot:notable-changes</id>
   <title>Colorado Wastewater Surveillance — notable changes</title>
-  <updated>2026-12-03T07:00:00+00:00</updated>
+  <updated>2026-12-07T07:00:00+00:00</updated>
   <author>
     <name>CoWastewaterBot</name>
   </author>
   <link href="https://cdphe.colorado.gov/dcphr/wastewater" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Notable changes in Colorado (CDPHE) wastewater surveillance data.</subtitle>
+  <entry>
+    <id>glenwood springs|ev-d68|2026-11-30</id>
+    <title>EV-D68 at Glenwood Springs — concentration up 184% vs. prior reading [2026-11-30]</title>
+    <updated>2026-11-30T07:00:00+00:00</updated>
+    <content>EV-D68 at Glenwood Springs — concentration up 184% vs. prior reading [2026-11-30]
+Concentration: 10180.0
+Why flagged: concentration up 184% vs. prior reading</content>
+    <published>2026-11-30T07:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>fort collins - drake|sars-cov-2|2026-11-19</id>
+    <title>sars-cov-2 at Fort Collins - Drake — concentration up 184% vs. prior reading [2026-11-19]</title>
+    <updated>2026-11-19T07:00:00+00:00</updated>
+    <content>sars-cov-2 at Fort Collins - Drake — concentration up 184% vs. prior reading [2026-11-19]
+Concentration: 29300.0
+Why flagged: concentration up 184% vs. prior reading</content>
+    <published>2026-11-19T07:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>boulder|sars-cov-2|2026-11-16</id>
+    <title>sars-cov-2 at Boulder — concentration up 187% vs. prior reading [2026-11-16]</title>
+    <updated>2026-11-16T07:00:00+00:00</updated>
+    <content>sars-cov-2 at Boulder — concentration up 187% vs. prior reading [2026-11-16]
+Concentration: 17700.0
+Why flagged: concentration up 187% vs. prior reading</content>
+    <published>2026-11-16T07:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>metro wastewater rwhtf - prc|sars-cov-2|2026-11-19</id>
+    <title>sars-cov-2 at Metro Wastewater RWHTF - PRC — concentration up 193% vs. prior reading [2026-11-19]</title>
+    <updated>2026-11-19T07:00:00+00:00</updated>
+    <content>sars-cov-2 at Metro Wastewater RWHTF - PRC — concentration up 193% vs. prior reading [2026-11-19]
+Concentration: 34900.0
+Why flagged: concentration up 193% vs. prior reading</content>
+    <published>2026-11-19T07:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>montrose|sars-cov-2|2026-12-02</id>
+    <title>sars-cov-2 at Montrose — concentration up 212% vs. prior reading [2026-12-02]</title>
+    <updated>2026-12-02T07:00:00+00:00</updated>
+    <content>sars-cov-2 at Montrose — concentration up 212% vs. prior reading [2026-12-02]
+Concentration: 149000.0
+Why flagged: concentration up 212% vs. prior reading</content>
+    <published>2026-12-02T07:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>fort collins - drake|sars-cov-2|2026-12-07</id>
+    <title>sars-cov-2 at Fort Collins - Drake — concentration up 222% vs. prior reading [2026-12-07]</title>
+    <updated>2026-12-07T07:00:00+00:00</updated>
+    <content>sars-cov-2 at Fort Collins - Drake — concentration up 222% vs. prior reading [2026-12-07]
+Concentration: 122000.0
+Why flagged: concentration up 222% vs. prior reading</content>
+    <published>2026-12-07T07:00:00+00:00</published>
+  </entry>
   <entry>
     <id>upper blue sd - breckenridge|fluav|2026-12-03</id>
     <title>FLUAV at Upper Blue SD - Breckenridge — concentration up 254% vs. prior reading [2026-12-03]</title>

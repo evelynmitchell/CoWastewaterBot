@@ -1,5 +1,59 @@
 [
   {
+    "id": "glenwood springs|ev-d68|2026-11-30",
+    "title": "EV-D68 at Glenwood Springs \u2014 concentration up 184% vs. prior reading [2026-11-30]",
+    "site": "Glenwood Springs",
+    "pathogen": "EV-D68",
+    "date": "2026-11-30T07:00:00+00:00",
+    "value": 10180.0,
+    "reason": "concentration up 184% vs. prior reading"
+  },
+  {
+    "id": "fort collins - drake|sars-cov-2|2026-11-19",
+    "title": "sars-cov-2 at Fort Collins - Drake \u2014 concentration up 184% vs. prior reading [2026-11-19]",
+    "site": "Fort Collins - Drake",
+    "pathogen": "sars-cov-2",
+    "date": "2026-11-19T07:00:00+00:00",
+    "value": 29300.0,
+    "reason": "concentration up 184% vs. prior reading"
+  },
+  {
+    "id": "boulder|sars-cov-2|2026-11-16",
+    "title": "sars-cov-2 at Boulder \u2014 concentration up 187% vs. prior reading [2026-11-16]",
+    "site": "Boulder",
+    "pathogen": "sars-cov-2",
+    "date": "2026-11-16T07:00:00+00:00",
+    "value": 17700.0,
+    "reason": "concentration up 187% vs. prior reading"
+  },
+  {
+    "id": "metro wastewater rwhtf - prc|sars-cov-2|2026-11-19",
+    "title": "sars-cov-2 at Metro Wastewater RWHTF - PRC \u2014 concentration up 193% vs. prior reading [2026-11-19]",
+    "site": "Metro Wastewater RWHTF - PRC",
+    "pathogen": "sars-cov-2",
+    "date": "2026-11-19T07:00:00+00:00",
+    "value": 34900.0,
+    "reason": "concentration up 193% vs. prior reading"
+  },
+  {
+    "id": "montrose|sars-cov-2|2026-12-02",
+    "title": "sars-cov-2 at Montrose \u2014 concentration up 212% vs. prior reading [2026-12-02]",
+    "site": "Montrose",
+    "pathogen": "sars-cov-2",
+    "date": "2026-12-02T07:00:00+00:00",
+    "value": 149000.0,
+    "reason": "concentration up 212% vs. prior reading"
+  },
+  {
+    "id": "fort collins - drake|sars-cov-2|2026-12-07",
+    "title": "sars-cov-2 at Fort Collins - Drake \u2014 concentration up 222% vs. prior reading [2026-12-07]",
+    "site": "Fort Collins - Drake",
+    "pathogen": "sars-cov-2",
+    "date": "2026-12-07T07:00:00+00:00",
+    "value": 122000.0,
+    "reason": "concentration up 222% vs. prior reading"
+  },
+  {
     "id": "upper blue sd - breckenridge|fluav|2026-12-03",
     "title": "FLUAV at Upper Blue SD - Breckenridge \u2014 concentration up 254% vs. prior reading [2026-12-03]",
     "site": "Upper Blue SD - Breckenridge",
