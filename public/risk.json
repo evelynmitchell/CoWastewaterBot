@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T15:10:15.979313+00:00",
+  "generated": "2026-12-16T15:07:44.773822+00:00",
   "sites": [
     {
       "site": "Aspen",
@@ -458,9 +458,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 38800.0,
           "latest_date": "2026-12-07",
-          "n_history": 287,
+          "n_history": 286,
           "quintile": 5,
-          "percentile": 0.815,
+          "percentile": 0.818,
           "trend": "rising",
           "trend_pct": 10.2,
           "level": 2,
@@ -1025,9 +1025,9 @@
           "pathogen": "sars-cov-2",
           "latest_value": 6090.0,
           "latest_date": "2026-12-06",
-          "n_history": 288,
+          "n_history": 287,
           "quintile": 3,
-          "percentile": 0.556,
+          "percentile": 0.557,
           "trend": "falling",
           "trend_pct": -72.3,
           "level": 1,
