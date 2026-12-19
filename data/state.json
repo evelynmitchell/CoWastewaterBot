@@ -1,5 +1,5 @@
 {
-  "latest_date": "2026-12-10T07:00:00+00:00",
+  "latest_date": "2026-12-15T07:00:00+00:00",
   "seen_keys": [
     "alamosa|ev-d68|2026-10-08",
     "alamosa|ev-d68|2026-10-22",
@@ -13,6 +13,7 @@
     "alamosa|sars-cov-2|2026-12-10",
     "aspen|ev-d68|2026-10-08",
     "aspen|ev-d68|2026-11-17",
+    "aspen|ev-d68|2026-12-15",
     "aspen|rsv|2026-07-16",
     "aspen|rsv|2026-07-30",
     "aspen|sars-cov-2|2026-07-07",
@@ -49,6 +50,7 @@
     "co springs - las vegas|sars-cov-2|2026-07-06",
     "durango|ev-d68|2026-10-19",
     "durango|ev-d68|2026-10-29",
+    "durango|ev-d68|2026-12-14",
     "durango|sars-cov-2|2026-07-13",
     "durango|sars-cov-2|2026-09-14",
     "durango|sars-cov-2|2026-10-01",

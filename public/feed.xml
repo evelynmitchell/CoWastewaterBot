@@ -2,13 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>urn:cowastewaterbot:notable-changes</id>
   <title>Colorado Wastewater Surveillance — notable changes</title>
-  <updated>2026-12-10T07:00:00+00:00</updated>
+  <updated>2026-12-15T07:00:00+00:00</updated>
   <author>
     <name>CoWastewaterBot</name>
   </author>
   <link href="https://cdphe.colorado.gov/dcphr/wastewater" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Notable changes in Colorado (CDPHE) wastewater surveillance data.</subtitle>
+  <entry>
+    <id>aspen|ev-d68|2026-12-15</id>
+    <title>EV-D68 at Aspen — concentration up 701% vs. prior reading [2026-12-15]</title>
+    <updated>2026-12-15T07:00:00+00:00</updated>
+    <content>EV-D68 at Aspen — concentration up 701% vs. prior reading [2026-12-15]
+Concentration: 90500.0
+Why flagged: concentration up 701% vs. prior reading</content>
+    <published>2026-12-15T07:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>durango|ev-d68|2026-12-14</id>
+    <title>EV-D68 at Durango — concentration up 763% vs. prior reading [2026-12-14]</title>
+    <updated>2026-12-14T07:00:00+00:00</updated>
+    <content>EV-D68 at Durango — concentration up 763% vs. prior reading [2026-12-14]
+Concentration: 40800.0
+Why flagged: concentration up 763% vs. prior reading</content>
+    <published>2026-12-14T07:00:00+00:00</published>
+  </entry>
   <entry>
     <id>telluride|sars-cov-2|2026-12-09</id>
     <title>sars-cov-2 at Telluride — concentration up 281% vs. prior reading [2026-12-09]</title>
