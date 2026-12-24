@@ -1,5 +1,77 @@
 [
   {
+    "id": "boulder|sars-cov-2|2026-12-17",
+    "title": "sars-cov-2 at Boulder \u2014 concentration up 223% vs. prior reading [2026-12-17]",
+    "site": "Boulder",
+    "pathogen": "sars-cov-2",
+    "date": "2026-12-17T07:00:00+00:00",
+    "value": 91500.0,
+    "reason": "concentration up 223% vs. prior reading"
+  },
+  {
+    "id": "metro wastewater rwhtf - cc|sars-cov-2|2026-12-17",
+    "title": "sars-cov-2 at Metro Wastewater RWHTF - CC \u2014 concentration up 239% vs. prior reading [2026-12-17]",
+    "site": "Metro Wastewater RWHTF - CC",
+    "pathogen": "sars-cov-2",
+    "date": "2026-12-17T07:00:00+00:00",
+    "value": 89100.0,
+    "reason": "concentration up 239% vs. prior reading"
+  },
+  {
+    "id": "glenwood springs|sars-cov-2|2026-12-17",
+    "title": "sars-cov-2 at Glenwood Springs \u2014 concentration up 288% vs. prior reading [2026-12-17]",
+    "site": "Glenwood Springs",
+    "pathogen": "sars-cov-2",
+    "date": "2026-12-17T07:00:00+00:00",
+    "value": 48500.0,
+    "reason": "concentration up 288% vs. prior reading"
+  },
+  {
+    "id": "alamosa|fluav|2026-12-17",
+    "title": "FLUAV at Alamosa \u2014 concentration up 354% vs. prior reading [2026-12-17]",
+    "site": "Alamosa",
+    "pathogen": "FLUAV",
+    "date": "2026-12-17T07:00:00+00:00",
+    "value": 23900.0,
+    "reason": "concentration up 354% vs. prior reading"
+  },
+  {
+    "id": "silverthorne/dillon|sars-cov-2|2026-12-16",
+    "title": "sars-cov-2 at Silverthorne/Dillon \u2014 concentration up 379% vs. prior reading [2026-12-16]",
+    "site": "Silverthorne/Dillon",
+    "pathogen": "sars-cov-2",
+    "date": "2026-12-16T07:00:00+00:00",
+    "value": 135000.0,
+    "reason": "concentration up 379% vs. prior reading"
+  },
+  {
+    "id": "greeley|sars-cov-2|2026-12-16",
+    "title": "sars-cov-2 at Greeley \u2014 concentration up 417% vs. prior reading [2026-12-16]",
+    "site": "Greeley",
+    "pathogen": "sars-cov-2",
+    "date": "2026-12-16T07:00:00+00:00",
+    "value": 56900.0,
+    "reason": "concentration up 417% vs. prior reading"
+  },
+  {
+    "id": "durango|sars-cov-2|2026-12-16",
+    "title": "sars-cov-2 at Durango \u2014 concentration up 883% vs. prior reading [2026-12-16]",
+    "site": "Durango",
+    "pathogen": "sars-cov-2",
+    "date": "2026-12-16T07:00:00+00:00",
+    "value": 227000.0,
+    "reason": "concentration up 883% vs. prior reading"
+  },
+  {
+    "id": "metro wastewater rwhtf - prc|sars-cov-2|2026-12-17",
+    "title": "sars-cov-2 at Metro Wastewater RWHTF - PRC \u2014 concentration up 1677% vs. prior reading [2026-12-17]",
+    "site": "Metro Wastewater RWHTF - PRC",
+    "pathogen": "sars-cov-2",
+    "date": "2026-12-17T07:00:00+00:00",
+    "value": 88300.0,
+    "reason": "concentration up 1677% vs. prior reading"
+  },
+  {
     "id": "aspen|ev-d68|2026-12-15",
     "title": "EV-D68 at Aspen \u2014 concentration up 701% vs. prior reading [2026-12-15]",
     "site": "Aspen",
