@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "days_since_update": 7,
-  "days_since_last_outage": 22,
+  "days_since_update": 8,
+  "days_since_last_outage": 23,
   "outage_events": 3,
   "last_data_date": "2026-12-17",
   "last_outage_date": "2026-12-02",
-  "last_checked": "2026-12-24T15:08:53.125424+00:00",
+  "last_checked": "2026-12-25T15:07:42.597508+00:00",
   "in_outage": false
 }
